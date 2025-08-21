@@ -1,0 +1,10 @@
+insightface>=0.7.3
+onnxruntime>=1.18.0
+# или вместо onnxruntime:
+# onnxruntime-gpu>=1.18.0
+numpy>=1.26
+opencv-python>=4.9.0
+pillow
+tomli
+
+

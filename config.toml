@@ -1,0 +1,37 @@
+[bundle]
+# Какой пакет весов использовать: "antelopev2" или "buffalo_l"
+model_name = "buffalo_l"
+
+[paths]
+# Папка, где лежат скачанные модели
+weights_dir = "weights"
+
+[inputs]
+# Файлы для сравнения
+doc    = "outputs/document2.jpg"
+selfie = "outputs/selfie2.jpg"
+
+# Куда складывать дебаг-артефакты и отчёт
+out = "out_dir"
+
+[settings]
+# 1 = использовать GPU (если доступно), 0 = только CPU
+use_gpu = 1
+
+# Размер входа детектора (ширина, высота)
+det_size = [960, 960]
+
+# Порог уверенности детектора (0.0–1.0)
+det_thresh = 0.30
+
+# Углы поворота документа (если фото сделано криво)
+doc_angles = [0, 90, -90, 15, -15, 30, -30]
+
+# Порог cosine similarity для верификации (чем выше, тем строже)
+threshold = 0.60
+
+[download]
+# Настройки скачивания весов
+fix_nested = true
+overwrite  = false
+timeout    = 60
